@@ -1,0 +1,23 @@
+{
+  "name": "qa-internship-test-task",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ab3908175-maker/qa-internship-test-task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ab3908175-maker/qa-internship-test-task/issues"
+  },
+  "homepage": "https://github.com/ab3908175-maker/qa-internship-test-task#readme"
+}
